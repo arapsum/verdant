@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-03T13:50:00Z",
+  "title": "Design System: Verdant",
+  "extensions": {
+    "colorMeta": {
+      "forest": { "role": "primary", "displayName": "Forest" },
+      "mint": { "role": "surface", "displayName": "Mint" },
+      "ink": { "role": "foreground", "displayName": "Ink" },
+      "muted": { "role": "secondary foreground", "displayName": "Muted" }
+    },
+    "typographyMeta": {
+      "display-medium": { "displayName": "Display", "purpose": "Onboarding headlines and account balances; actual Manrope 800." },
+      "body-large": { "displayName": "Body", "purpose": "Manrope 500 with scalable sp units." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "onboarding-crossfade", "value": "250ms", "purpose": "Enter the dashboard." },
+      { "name": "screen-crossfade", "value": "180ms", "purpose": "Switch destinations." },
+      { "name": "trend-bar", "value": "220ms", "purpose": "Animate chart bar state." }
+    ],
+    "breakpoints": [{ "name": "navigation-rail", "value": "700dp" }]
+  },
+  "components": [
+    {
+      "name": "Primary Button", "kind": "button", "refersTo": "button-primary",
+      "description": "Panel illustration of the native 56dp primary action.",
+      "html": "<button class='ds-primary'>Get Started</button>",
+      "css": ".ds-primary{background:#105746;color:white;border:0;border-radius:99px;min-height:56px;padding:12px 32px;font:700 15px Manrope,sans-serif}.ds-primary:hover{background:#073f33}.ds-primary:focus-visible{outline:2px solid #36966b;outline-offset:3px}.ds-primary:disabled{opacity:.4}"
+    },
+    {
+      "name": "Amount Input", "kind": "input", "refersTo": "input",
+      "description": "Panel illustration of a native outlined demo amount field.",
+      "html": "<label class='ds-field'>Amount in USD<input aria-label='Amount in USD' placeholder='$ 0.00'></label>",
+      "css": ".ds-field{display:grid;gap:8px;color:#13292d;font:500 13px Manrope,sans-serif}.ds-field input{min-height:56px;border:1px solid #5f7478;border-radius:20px;padding:0 16px;background:#fbfdfc;color:#13292d;font:500 15px Manrope,sans-serif}.ds-field input:focus-visible{outline:2px solid #105746;outline-offset:2px}"
+    },
+    {
+      "name": "Navigation", "kind": "nav", "refersTo": "navigation",
+      "description": "Panel illustration; the native app also includes icons and a central transfer action.",
+      "html": "<nav class='ds-nav'><button aria-current='page'>Home</button><button>Analytics</button><button>Cards</button><button>Profile</button></nav>",
+      "css": ".ds-nav{display:flex;gap:8px;background:white;min-height:78px;align-items:center}.ds-nav button{flex:1;min-height:48px;border:0;border-radius:12px;background:white;color:#5f7478;font:600 10px Manrope,sans-serif}.ds-nav button[aria-current]{color:#105746}.ds-nav button:hover{background:#f3f9f4}.ds-nav button:focus-visible{outline:2px solid #105746}"
+    },
+    {
+      "name": "Analytics Filter", "kind": "chip", "refersTo": "analytics-tab",
+      "description": "Panel illustration of selected analytics state; native filters expose tab semantics.",
+      "html": "<div class='ds-filters' role='tablist'><button role='tab' aria-selected='true'>Spending</button><button role='tab' aria-selected='false'>Income</button></div>",
+      "css": ".ds-filters{display:flex;border-radius:99px;background:#eff7f0}.ds-filters button{flex:1;min-height:48px;border:0;border-radius:99px;background:transparent;color:#13292d;font:600 12px Manrope,sans-serif}.ds-filters button[aria-selected=true]{background:#105746;color:white}.ds-filters button:hover{filter:brightness(.96)}.ds-filters button:focus-visible{outline:2px solid #36966b;outline-offset:2px}"
+    },
+    {
+      "name": "Balance Card", "kind": "card", "refersTo": "balance-card",
+      "description": "Panel illustration of native hierarchy; Canvas sparkline is drawn in the app.",
+      "html": "<article class='ds-balance'><span>Total Balance</span><strong>$12,480.50</strong><small>+12.6% vs last month</small></article>",
+      "css": ".ds-balance{display:grid;gap:10px;min-height:114px;padding:21px;border-radius:24px;background:linear-gradient(135deg,#0b4b3c,#185c49,#073f33);color:white;font:700 17px Manrope,sans-serif}.ds-balance strong{font:800 40px Manrope,sans-serif}.ds-balance small{font:600 12px Manrope,sans-serif;color:#dbebe1}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Your Money, Better Days",
+    "overview": "Native Android banking UI with placeholder data, preserving the supplied forest-green and mint reference. Stronger typography reflects the user's requested refinement.",
+    "keyCharacteristics": ["Forest green actions", "Mint supporting surfaces", "Actual Manrope variable weights", "Native Compose interaction"],
+    "rules": [{ "name": "Native source is authoritative", "body": "Panel snippets illustrate tokens only; Compose theme and components define runtime behavior.", "section": "typography" }],
+    "dos": ["Use dp for geometry and sp for text", "Preserve selected and labeled accessibility states", "Keep chart tooltips independent of bar width"],
+    "donts": ["Do not imply placeholder financial actions are real", "Do not claim unperformed device tests passed"]
+  }
+}
